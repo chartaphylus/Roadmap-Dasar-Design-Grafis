@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             title: "Pustaka Identitas Visual & Merek",
             icon: "fa-solid fa-swatchbook",
-            image: "media/Anas10A.png",
+            image: "Media/Anas10A.png",
             author: "Anas (10A)",
             desc: "Bermula dari rancangan logo hingga perumusan panduan palet warna dan tipografi sekolah yang seragam untuk aplikasi.",
             tujuan: [
@@ -20,7 +20,7 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             title: "Rangkaian Antarmuka Pengguna (UI)",
             icon: "fa-solid fa-mobile-screen",
-            image: "media/Farand10B.png",
+            image: "Media/Farand10B.png",
             author: "Farand (10B)",
             desc: "Produk layar statis yang siap mendemonstrasikan keluhan pengguna melalui tatap muka visual modern dan super halus.",
             tujuan: [
@@ -34,7 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             title: "Simulasi Purwarupa Hidup (Live Prototype)",
             icon: "fa-solid fa-wand-magic-sparkles",
-            image: "media/Kevin10A.png",
+            image: "Media/Kevin10A.png",
             author: "Kevin (10A)",
             desc: "Mahakarya simulasi presentasi. Karya mati yang kini bisa ditekan, digeser, berpindah halaman layaknya HP sungguhan.",
             tujuan: [
@@ -48,7 +48,7 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             title: "Uji Ergonomis & Aksesibilitas Publik",
             icon: "fa-solid fa-eye",
-            image: "media/Reza10B.png",
+            image: "Media/Reza10B.png",
             author: "Reza (10B)",
             desc: "Laporan kesuksesan aplikasi yang diuji ke lapangan. Menjamin anak-anak pengguna kacamata dapat nyaman membaca aplikasi.",
             tujuan: [
@@ -62,7 +62,7 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             title: "Dokumen Master Pengembang (Hand-off)",
             icon: "fa-solid fa-folder-tree",
-            image: "media/Abiyu10B.png",
+            image: "Media/Abiyu10B.png",
             author: "Abiyu (10B)",
             desc: "Puncak serah terima industri. Proyek berisikan kumpulan susunan berkas grafis akurat skala piksel siap dibaca oleh arsitek Programmer!",
             tujuan: [
