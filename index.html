@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roadmap Dasar Design Grafis</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .toggle-version {
+            margin-top: 30px;
+            display: inline-flex;
+            background: rgba(0, 0, 0, 0.05);
+            padding: 6px;
+            border-radius: 30px;
+        }
+
+        .toggle-btn {
+            padding: 10px 24px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toggle-btn.active {
+            background: white;
+            color: var(--figma-purple);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .toggle-btn:hover:not(.active) {
+            color: var(--text-primary);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <header class="roadmap-header">
+            <div class="header-icon"><i class="fab fa-figma"></i></div>
+            <h3 class="vision-text">Mastering UI/UX</h3>
+            <h1 class="title">Roadmap Dasar Design Grafis</h1>
+            <h2 class="subtitle">Edisi Lengkap Alur Pembelajaran Figma</h2>
+            <p class="header-desc">Mengakar dari konsep dasar hingga menghasilkan desainer antarmuka yang siap membangun
+                produk digital.</p>
+
+            <div class="toggle-version">
+                <a href="index.html" class="toggle-btn active"><i class="fa-solid fa-graduation-cap"></i> Versi Pola
+                    Teknik</a>
+                <a href="index_v2.html" class="toggle-btn"><i class="fa-solid fa-rocket"></i> Versi Pencapaian Goal</a>
+            </div>
+        </header>
+
+        <section class="roadmap-section">
+            <div class="roadmap-wrapper">
+                <svg class="root-svg" id="timeline-svg">
+                    <defs>
+                        <linearGradient id="root-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#F24E1E" />
+                            <stop offset="33%" stop-color="#A259FF" />
+                            <stop offset="66%" stop-color="#1ABCFE" />
+                            <stop offset="100%" stop-color="#0ACF83" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <div id="timeline-container">
+                    <!-- Konten digenerate dari script.js -->
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

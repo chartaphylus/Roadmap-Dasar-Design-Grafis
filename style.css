@@ -1,0 +1,361 @@
+:root {
+    --bg-main: #FAFAFA;
+    --text-primary: #1E293B;
+    --text-secondary: #475569;
+    --figma-red: #F24E1E;
+    --figma-purple: #A259FF;
+    --figma-blue: #1ABCFE;
+    --figma-green: #0ACF83;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    background: var(--bg-main) url('data:image/svg+xml;utf8,<svg width="20" height="20" xmlns="http://www.w3.org/2000/svg"><circle cx="2" cy="2" r="1" fill="rgba(0,0,0,0.05)"/></svg>');
+    color: var(--text-primary);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.page-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 40px;
+}
+
+/* Header Centered premium */
+.roadmap-header {
+    text-align: center;
+    margin-bottom: 80px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.header-icon {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+    display: inline-block;
+    background: linear-gradient(135deg, var(--figma-red), var(--figma-purple));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 10px 15px rgba(162, 89, 255, 0.3));
+}
+
+.vision-text {
+    color: var(--figma-purple);
+    font-size: 1.1rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    margin-bottom: 10px;
+    display: inline-block;
+    padding: 5px 15px;
+    background: rgba(162, 89, 255, 0.1);
+    border-radius: 20px;
+}
+
+.title {
+    color: #111827;
+    font-size: 3.2rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    line-height: 1.1;
+}
+
+.subtitle {
+    color: var(--figma-blue);
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.header-desc {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* Wrapper SVG Terpusat */
+.roadmap-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.roadmap-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    padding: 30px 0;
+}
+
+.root-svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Baris Grid Item */
+#timeline-container {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.node-row {
+    display: flex;
+    width: 100%;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.3, 0.5, 0.2, 1);
+}
+
+.node-row.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Susunan Desktop Berselang-seling */
+.node-row.left {
+    justify-content: flex-start;
+    padding-right: 50%;
+}
+
+.node-row.right {
+    justify-content: flex-end;
+    padding-left: 50%;
+}
+
+/* Gaya Premium Card Material */
+.node-card {
+    width: 100%;
+    max-width: 440px;
+    /* Lebar optimal desktop */
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 25px 30px;
+    border-radius: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 20px 40px -10px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    position: relative;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    z-index: 2;
+    /* Di atas garis SVG */
+}
+
+.node-row.left .node-card {
+    margin-right: 40px;
+}
+
+.node-row.right .node-card {
+    margin-left: 40px;
+}
+
+.node-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.1);
+    border-color: white;
+}
+
+/* Node Header & Icon */
+.node-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 5px;
+}
+
+.node-icon {
+    width: 55px;
+    height: 55px;
+    background: linear-gradient(135deg, #F3F4F6, #FFFFFF);
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    color: var(--figma-purple);
+    box-shadow: 0 8px 16px rgba(162, 89, 255, 0.15);
+    margin-bottom: 15px;
+}
+
+.node-badge {
+    background: #E0E7FF;
+    color: #4338CA;
+    font-weight: 800;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.node-title {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #111827;
+    line-height: 1.3;
+}
+
+/* Konten Teks */
+.node-desc {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Box Tujuan Pembelajaran */
+.tujuan-box {
+    background: #F8FAFC;
+    border-radius: 14px;
+    padding: 15px 20px;
+    border-left: 4px solid var(--figma-blue);
+}
+
+.tujuan-title {
+    color: #1E293B;
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.tujuan-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.tujuan-list li {
+    font-size: 0.85rem;
+    color: #475569;
+    display: flex;
+    align-items: flex-start;
+    line-height: 1.4;
+}
+
+.tujuan-list i {
+    margin-top: 3px;
+}
+
+/* Dot penyambung ke garis akar */
+.connector-dot {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    background: white;
+    border: 4px solid var(--figma-purple);
+    border-radius: 50%;
+    z-index: 5;
+    box-shadow: 0 0 10px rgba(162, 89, 255, 0.4);
+}
+
+/* Pewarnaan Dinamis Kategori (Bab 1 vs Bab 2) */
+.node-row[data-group="1"] .node-icon {
+    color: var(--figma-red);
+    box-shadow: 0 8px 16px rgba(242, 78, 30, 0.15);
+}
+
+.node-row[data-group="1"] .node-badge {
+    background: #FEE2E2;
+    color: #DC2626;
+}
+
+.node-row[data-group="1"] .connector-dot {
+    border-color: var(--figma-red);
+    box-shadow: 0 0 10px rgba(242, 78, 30, 0.4);
+}
+
+.node-row[data-group="1"] .tujuan-box {
+    border-left-color: var(--figma-red);
+}
+
+.node-row[data-group="2"] .node-icon {
+    color: var(--figma-purple);
+    box-shadow: 0 8px 16px rgba(162, 89, 255, 0.15);
+}
+
+.node-row[data-group="2"] .node-badge {
+    background: #F3E8FF;
+    color: #7E22CE;
+}
+
+.node-row[data-group="2"] .connector-dot {
+    border-color: var(--figma-purple);
+}
+
+.node-row[data-group="2"] .tujuan-box {
+    border-left-color: var(--figma-purple);
+}
+
+/* --- TAMPILAN MOBILE: Semua sejajar kiri --- */
+@media (max-width: 900px) {
+    .page-wrapper {
+        padding: 40px 15px;
+    }
+
+    .title {
+        font-size: 2.2rem;
+    }
+
+    .subtitle {
+        font-size: 1.2rem;
+    }
+
+    .header-desc {
+        font-size: 0.95rem;
+    }
+
+    .roadmap-wrapper {
+        padding: 20px 0;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .node-row.left,
+    .node-row.right {
+        justify-content: flex-start;
+        padding-left: 60px;
+        padding-right: 0;
+        width: 100%;
+    }
+
+    .node-row.left .node-card,
+    .node-row.right .node-card {
+        margin: 0;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .node-card {
+        padding: 20px 15px;
+    }
+
+    #timeline-container {
+        gap: 30px;
+        width: 100%;
+    }
+}
